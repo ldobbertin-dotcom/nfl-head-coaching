@@ -1,1 +1,0 @@
-# nfl-head-coaching
